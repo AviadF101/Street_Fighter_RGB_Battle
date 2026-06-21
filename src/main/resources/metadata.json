@@ -1,0 +1,161 @@
+{
+  "character": {
+    "id": "57f84197-3387-4b07-945d-9da343096b65",
+    "name": "Professional 16-bit pixel art sprite sheet, side view of a muscular street fighter. He is wearing an orange puffer jacket and dark blue cargo pants with combat boots. CHARACTER MUST HAVE A FIGHTING GUARD STANCE: both hands up protecting his face in all frames. Athletic body proportions, realistic height (not chibi). 5-frame walking animation sequence. Sharp pixel details, vibrant colors, solid bright green background. Street-fighting aesthetic, gritty and determined. Consistent character design across all poses",
+    "prompt": "Professional 16-bit pixel art sprite sheet, side view of a muscular street fighter. He is wearing an orange puffer jacket and dark blue cargo pants with combat boots. CHARACTER MUST HAVE A FIGHTING GUARD STANCE: both hands up protecting his face in all frames. Athletic body proportions, realistic height (not chibi). 5-frame walking animation sequence. Sharp pixel details, vibrant colors, solid bright green background. Street-fighting aesthetic, gritty and determined. Consistent character design across all poses",
+    "size": {
+      "width": 92,
+      "height": 92
+    },
+    "template_id": "mannequin",
+    "directions": 8,
+    "view": "side",
+    "created_at": "2026-05-06T14:49:19.769134+00:00"
+  },
+  "frames": {
+    "rotations": {
+      "south": "rotations/south.png",
+      "south-east": "rotations/south-east.png",
+      "east": "rotations/east.png",
+      "north-east": "rotations/north-east.png",
+      "north": "rotations/north.png",
+      "north-west": "rotations/north-west.png",
+      "west": "rotations/west.png",
+      "south-west": "rotations/south-west.png"
+    },
+    "animations": {
+      "Falling_Back_Death-30632829": {
+        "west": [
+          "animations/Falling_Back_Death-30632829/west/frame_000.png",
+          "animations/Falling_Back_Death-30632829/west/frame_001.png",
+          "animations/Falling_Back_Death-30632829/west/frame_002.png",
+          "animations/Falling_Back_Death-30632829/west/frame_003.png",
+          "animations/Falling_Back_Death-30632829/west/frame_004.png",
+          "animations/Falling_Back_Death-30632829/west/frame_005.png",
+          "animations/Falling_Back_Death-30632829/west/frame_006.png"
+        ],
+        "east": [
+          "animations/Falling_Back_Death-30632829/east/frame_000.png",
+          "animations/Falling_Back_Death-30632829/east/frame_001.png",
+          "animations/Falling_Back_Death-30632829/east/frame_002.png",
+          "animations/Falling_Back_Death-30632829/east/frame_003.png",
+          "animations/Falling_Back_Death-30632829/east/frame_004.png",
+          "animations/Falling_Back_Death-30632829/east/frame_005.png",
+          "animations/Falling_Back_Death-30632829/east/frame_006.png"
+        ]
+      },
+      "A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100": {
+        "east": [
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_000.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_001.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_002.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_003.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_004.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_005.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_006.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_007.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/east/frame_008.png"
+        ],
+        "west": [
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_000.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_001.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_002.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_003.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_004.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_005.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_006.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_007.png",
+          "animations/A_high-quality_2D_game_sprite_sheet_of_a_muscular-f30e7100/west/frame_008.png"
+        ]
+      },
+      "Running-0a9f6f1d": {
+        "west": [
+          "animations/Running-0a9f6f1d/west/frame_000.png",
+          "animations/Running-0a9f6f1d/west/frame_001.png",
+          "animations/Running-0a9f6f1d/west/frame_002.png",
+          "animations/Running-0a9f6f1d/west/frame_003.png"
+        ],
+        "east": [
+          "animations/Running-0a9f6f1d/east/frame_000.png",
+          "animations/Running-0a9f6f1d/east/frame_001.png",
+          "animations/Running-0a9f6f1d/east/frame_002.png",
+          "animations/Running-0a9f6f1d/east/frame_003.png"
+        ]
+      },
+      "Lead_Jab-4996f7a3": {
+        "east": [
+          "animations/Lead_Jab-4996f7a3/east/frame_000.png",
+          "animations/Lead_Jab-4996f7a3/east/frame_001.png",
+          "animations/Lead_Jab-4996f7a3/east/frame_002.png"
+        ],
+        "west": [
+          "animations/Lead_Jab-4996f7a3/west/frame_000.png",
+          "animations/Lead_Jab-4996f7a3/west/frame_001.png",
+          "animations/Lead_Jab-4996f7a3/west/frame_002.png"
+        ]
+      },
+      "Fight_Stance_Idle-1b93d718": {
+        "west": [
+          "animations/Fight_Stance_Idle-1b93d718/west/frame_000.png",
+          "animations/Fight_Stance_Idle-1b93d718/west/frame_001.png",
+          "animations/Fight_Stance_Idle-1b93d718/west/frame_002.png",
+          "animations/Fight_Stance_Idle-1b93d718/west/frame_003.png",
+          "animations/Fight_Stance_Idle-1b93d718/west/frame_004.png",
+          "animations/Fight_Stance_Idle-1b93d718/west/frame_005.png",
+          "animations/Fight_Stance_Idle-1b93d718/west/frame_006.png",
+          "animations/Fight_Stance_Idle-1b93d718/west/frame_007.png"
+        ],
+        "east": [
+          "animations/Fight_Stance_Idle-1b93d718/east/frame_000.png",
+          "animations/Fight_Stance_Idle-1b93d718/east/frame_001.png",
+          "animations/Fight_Stance_Idle-1b93d718/east/frame_002.png",
+          "animations/Fight_Stance_Idle-1b93d718/east/frame_003.png",
+          "animations/Fight_Stance_Idle-1b93d718/east/frame_004.png",
+          "animations/Fight_Stance_Idle-1b93d718/east/frame_005.png",
+          "animations/Fight_Stance_Idle-1b93d718/east/frame_006.png",
+          "animations/Fight_Stance_Idle-1b93d718/east/frame_007.png"
+        ]
+      },
+      "High_Kick-a13fa397": {
+        "west": [
+          "animations/High_Kick-a13fa397/west/frame_000.png",
+          "animations/High_Kick-a13fa397/west/frame_001.png",
+          "animations/High_Kick-a13fa397/west/frame_002.png",
+          "animations/High_Kick-a13fa397/west/frame_003.png",
+          "animations/High_Kick-a13fa397/west/frame_004.png",
+          "animations/High_Kick-a13fa397/west/frame_005.png",
+          "animations/High_Kick-a13fa397/west/frame_006.png"
+        ],
+        "east": [
+          "animations/High_Kick-a13fa397/east/frame_000.png",
+          "animations/High_Kick-a13fa397/east/frame_001.png",
+          "animations/High_Kick-a13fa397/east/frame_002.png",
+          "animations/High_Kick-a13fa397/east/frame_003.png",
+          "animations/High_Kick-a13fa397/east/frame_004.png",
+          "animations/High_Kick-a13fa397/east/frame_005.png",
+          "animations/High_Kick-a13fa397/east/frame_006.png"
+        ]
+      },
+      "Taking_Punch-fa7259b3": {
+        "west": [
+          "animations/Taking_Punch-fa7259b3/west/frame_000.png",
+          "animations/Taking_Punch-fa7259b3/west/frame_001.png",
+          "animations/Taking_Punch-fa7259b3/west/frame_002.png",
+          "animations/Taking_Punch-fa7259b3/west/frame_003.png",
+          "animations/Taking_Punch-fa7259b3/west/frame_004.png",
+          "animations/Taking_Punch-fa7259b3/west/frame_005.png"
+        ],
+        "east": [
+          "animations/Taking_Punch-fa7259b3/east/frame_000.png",
+          "animations/Taking_Punch-fa7259b3/east/frame_001.png",
+          "animations/Taking_Punch-fa7259b3/east/frame_002.png",
+          "animations/Taking_Punch-fa7259b3/east/frame_003.png",
+          "animations/Taking_Punch-fa7259b3/east/frame_004.png",
+          "animations/Taking_Punch-fa7259b3/east/frame_005.png"
+        ]
+      }
+    }
+  },
+  "export_version": "2.0",
+  "export_date": "2026-05-06T21:56:31.775942"
+}
